@@ -9,6 +9,7 @@ STEPS = [
     ["k05_shift_stability.py"], ["k06_rival_forms.py"], ["k07_interval_and_equal_info.py"],
     ["k09_prediction_value.py"], ["h02_course_policy.py", "tables"], ["h02_course_policy.py", "report"],
     ["h02_course_policy.py", "q"], ["k02_policy.py"],
+    ["k11_shift_last_year.py"], ["k12_forecast_checks.py"],
 ]
 CODE = Path(__file__).resolve().parent / "code"
 LOGS = Path(__file__).resolve().parent / "results" / "logs"

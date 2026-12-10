@@ -60,6 +60,8 @@ Or run single scripts from the `code/` folder. Outputs go to `results/` (csv and
 | 14 | `k09_prediction_value.py` | Individual prediction (log loss) |
 | 15 | `h02_course_policy.py tables`, `q`, `report` | Known-truth policy experiments |
 | 16 | `k02_policy.py` | Policy factorial over effect variation (tau) and other effect forms |
+| 17 | `k11_shift_last_year.py` | Last year's course rates against the fitted shift |
+| 18 | `k12_forecast_checks.py` | Per-course forecast checks, including 2014B fitted on 2013B only |
 
 `d02_rq123.py`, `d06_rl.py`, `d09_rl_extend.py` and `d10_transfer_exact.py` are shared modules (data loading, state tiers, simulators, known-truth worlds and policy search); `paths.py` sets the folder locations.
 
@@ -70,7 +72,7 @@ Or run single scripts from the `code/` folder. Outputs go to `results/` (csv and
 | Table II | `k01_portability.py` |
 | Table III | `p02_cross_presentation.py`, `k01c_gradient_placebo.py`, `k01d_signal_check.py` |
 | Table IV | `k01f_bounds_placebos.py` |
-| Table V | `h01_course_state.py`, `k01_portability.py`, `k04_final_checks.py`, `k07_interval_and_equal_info.py` |
+| Table V and Section V-C | `h01_course_state.py`, `k01_portability.py`, `k04_final_checks.py`, `k07_interval_and_equal_info.py`, `k11_shift_last_year.py`, `k12_forecast_checks.py` |
 | Tables S1, S8 | `k04_final_checks.py` |
 | Table S2 | `k06_rival_forms.py` |
 | Table S3 | `k01c_gradient_placebo.py` |
