@@ -2,7 +2,7 @@
 
 Code for the paper:
 
-> H. N. Yasin, "Does a Student State Carry Across Courses? Course Baselines for Reinforcement Learning Simulators in Academic Advising," manuscript, 2026.
+> H. N. Yasin, "Does Student State Predict Success Consistently Across Courses? A Portability Audit for Reinforcement Learning Simulators in Academic Advising," manuscript, 2026.
 
 The code applies a portability audit to count-based reinforcement learning (RL) simulators built on the Open University Learning Analytics Dataset (OULAD). The audit has four checks (Procedure 1 in the paper):
 
