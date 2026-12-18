@@ -2,7 +2,7 @@
 
 Code for the paper:
 
-> H. N. Yasin, "Does a Student State Carry Across Courses? Course Baselines for Reinforcement Learning Simulators in Academic Advising," manuscript under review.
+> H. N. Yasin, "Does a Student State Carry Across Courses? Course Baselines for Reinforcement Learning Simulators in Academic Advising," manuscript, 2026.
 
 The code applies a portability audit to count-based reinforcement learning (RL) simulators built on the Open University Learning Analytics Dataset (OULAD). The audit has four checks (Procedure 1 in the paper):
 
@@ -10,6 +10,8 @@ The code applies a portability audit to count-based reinforcement learning (RL) 
 2. **Measurement check:** compare the assessment counts, weights and timing behind each state level across courses.
 3. **Split check:** separate a course-level shift from a state-by-course interaction against a simulated noise floor, and test whether the interaction repeats on new students.
 4. **Policy-cost check:** in known-truth MDPs with assumed effects, report the policy cost of ignoring course as a share of the assumed gain.
+
+Section and table numbers below follow the manuscript. Comments inside the scripts use Roman numerals for the same items: Section IV-C is Section 4.3, and Table II is Table 2.
 
 ## Data
 
@@ -44,9 +46,9 @@ Or run single scripts from the `code/` folder. Outputs go to `results/` (csv and
 
 | Step | Script | Produces |
 |---|---|---|
-| 1 | `d01_build_states.py` | Enrollment-step panel at 28-day steps (Section III) |
+| 1 | `d01_build_states.py` | Enrollment-step panel at 28-day steps (Section 3) |
 | 2 | `h01_course_state.py` | Course forecasts of the simulators and last year's rate |
-| 3 | `p02_cross_presentation.py run` | The specified test, 2014J against 2014B (Section IV-C) |
+| 3 | `p02_cross_presentation.py run` | The specified test, 2014J against 2014B (Section 4.3) |
 | 4 | `k01_portability.py` | Shift and interaction sizes, repeat, assessment design, forecast table |
 | 5 | `k01b_what_is_it.py` | Where the repeating pattern sits |
 | 6 | `k01c_gradient_placebo.py` | Course gradients against placebos; Holm adjustment |
@@ -69,16 +71,16 @@ Or run single scripts from the `code/` folder. Outputs go to `results/` (csv and
 
 | Paper item | Script(s) |
 |---|---|
-| Table II | `k01_portability.py` |
-| Table III | `p02_cross_presentation.py`, `k01c_gradient_placebo.py`, `k01d_signal_check.py` |
-| Table IV | `k01f_bounds_placebos.py` |
-| Table V and Section V-C | `h01_course_state.py`, `k01_portability.py`, `k04_final_checks.py`, `k07_interval_and_equal_info.py`, `k11_shift_last_year.py`, `k12_forecast_checks.py` |
+| Table 2 | `k01_portability.py` |
+| Table 3 | `p02_cross_presentation.py`, `k01c_gradient_placebo.py`, `k01d_signal_check.py` |
+| Table 4 | `k01f_bounds_placebos.py` |
+| Table 5 and Section 5.3 | `h01_course_state.py`, `k01_portability.py`, `k04_final_checks.py`, `k07_interval_and_equal_info.py`, `k11_shift_last_year.py`, `k12_forecast_checks.py` |
 | Tables S1, S8 | `k04_final_checks.py` |
 | Table S2 | `k06_rival_forms.py` |
 | Table S3 | `k01c_gradient_placebo.py` |
 | Table S4 | `k01f_bounds_placebos.py` |
 | Table S5 | `k07_interval_and_equal_info.py` (`UNIT=module` for module resampling) |
-| Tables S6, S7 (and the data behind Fig. 5) | `k02_policy.py` |
+| Tables S6, S7 (and the data behind Figure 5) | `k02_policy.py` |
 | Tables S9, S10 | `k01_portability.py` |
 | Table S11 | `k09_prediction_value.py` |
 | Table S12 | `h02_course_policy.py` |
