@@ -4,11 +4,12 @@ from pathlib import Path
 
 STEPS = [
     ["d01_build_states.py"], ["h01_course_state.py"], ["p02_cross_presentation.py", "run"],
+    ["p01b_power_bootstrap.py"],
     ["k01_portability.py"], ["k01b_what_is_it.py"], ["k01c_gradient_placebo.py"], ["k01d_signal_check.py"],
     ["k01e_within_cell_noise.py"], ["k01f_bounds_placebos.py"], ["k04_final_checks.py"],
     ["k05_shift_stability.py"], ["k06_rival_forms.py"], ["k07_interval_and_equal_info.py"],
     ["k09_prediction_value.py"], ["h02_course_policy.py", "tables"], ["h02_course_policy.py", "report"],
-    ["h02_course_policy.py", "q"], ["k02_policy.py"],
+    ["h02_course_policy.py", "q"], ["k02_policy.py"], ["k10_regret_null.py"],
     ["k11_shift_last_year.py"], ["k12_forecast_checks.py"],
 ]
 CODE = Path(__file__).resolve().parent / "code"

@@ -49,21 +49,23 @@ Or run single scripts from the `code/` folder. Outputs go to `results/` (csv and
 | 1 | `d01_build_states.py` | Enrollment-step panel at 28-day steps (Section 3) |
 | 2 | `h01_course_state.py` | Course forecasts of the simulators and last year's rate |
 | 3 | `p02_cross_presentation.py run` | The specified test, 2014J against 2014B (Section 4.3) |
-| 4 | `k01_portability.py` | Shift and interaction sizes, repeat, assessment design, forecast table |
-| 5 | `k01b_what_is_it.py` | Where the repeating pattern sits |
-| 6 | `k01c_gradient_placebo.py` | Course gradients against placebos; Holm adjustment |
-| 7 | `k01d_signal_check.py` | Signal and shared variance; intake and finer measures |
-| 8 | `k01e_within_cell_noise.py` | Noise floor corrected for within-cell heterogeneity |
-| 9 | `k01f_bounds_placebos.py` | Covariance ceiling; fall in shared variance with placebos |
-| 10 | `k04_final_checks.py` | Length-aware simulator; ten other state definitions; leave-one-module-out |
-| 11 | `k05_shift_stability.py` | Stability of the course shift |
-| 12 | `k06_rival_forms.py` | Rival forms of the interaction |
-| 13 | `k07_interval_and_equal_info.py` | Bootstrap intervals for the split; information-matched lookup |
-| 14 | `k09_prediction_value.py` | Individual prediction (log loss) |
-| 15 | `h02_course_policy.py tables`, `q`, `report` | Known-truth policy experiments |
-| 16 | `k02_policy.py` | Policy factorial over effect variation (tau) and other effect forms |
-| 17 | `k11_shift_last_year.py` | Last year's course rates against the fitted shift |
-| 18 | `k12_forecast_checks.py` | Per-course forecast checks, including 2014B fitted on 2013B only |
+| 4 | `p01b_power_bootstrap.py` | False-positive rate and power of the specified test (Section 4.3) |
+| 5 | `k01_portability.py` | Shift and interaction sizes, repeat, assessment design, forecast table |
+| 6 | `k01b_what_is_it.py` | Where the repeating pattern sits |
+| 7 | `k01c_gradient_placebo.py` | Course gradients against placebos; Holm adjustment |
+| 8 | `k01d_signal_check.py` | Signal and shared variance; intake and finer measures |
+| 9 | `k01e_within_cell_noise.py` | Noise floor corrected for within-cell heterogeneity |
+| 10 | `k01f_bounds_placebos.py` | Covariance ceiling; fall in shared variance with placebos |
+| 11 | `k04_final_checks.py` | Length-aware simulator; ten other state definitions; leave-one-module-out |
+| 12 | `k05_shift_stability.py` | Stability of the course shift |
+| 13 | `k06_rival_forms.py` | Rival forms of the interaction |
+| 14 | `k07_interval_and_equal_info.py` | Bootstrap intervals for the split; information-matched lookup |
+| 15 | `k09_prediction_value.py` | Individual prediction (log loss) |
+| 16 | `h02_course_policy.py tables`, `report`, `q` | Known-truth policy experiments |
+| 17 | `k02_policy.py` | Policy factorial over effect variation (tau) and other effect forms |
+| 18 | `k10_regret_null.py` | Pooled policy regret against a sampling null (Table S12) |
+| 19 | `k11_shift_last_year.py` | Last year's course rates against the fitted shift |
+| 20 | `k12_forecast_checks.py` | Per-course forecast checks, including 2014B fitted on 2013B only |
 
 `d02_rq123.py`, `d06_rl.py`, `d09_rl_extend.py` and `d10_transfer_exact.py` are shared modules (data loading, state tiers, simulators, known-truth worlds and policy search); `paths.py` sets the folder locations.
 
@@ -73,6 +75,7 @@ Or run single scripts from the `code/` folder. Outputs go to `results/` (csv and
 |---|---|
 | Table 2 | `k01_portability.py` |
 | Table 3 | `p02_cross_presentation.py`, `k01c_gradient_placebo.py`, `k01d_signal_check.py` |
+| Section 4.3, false-positive rate and power | `p01b_power_bootstrap.py` |
 | Table 4 | `k01f_bounds_placebos.py` |
 | Table 5 and Section 5.3 | `h01_course_state.py`, `k01_portability.py`, `k04_final_checks.py`, `k07_interval_and_equal_info.py`, `k11_shift_last_year.py`, `k12_forecast_checks.py` |
 | Tables S1, S8 | `k04_final_checks.py` |
@@ -83,7 +86,7 @@ Or run single scripts from the `code/` folder. Outputs go to `results/` (csv and
 | Tables S6, S7 (and the data behind Figure 5) | `k02_policy.py` |
 | Tables S9, S10 | `k01_portability.py` |
 | Table S11 | `k09_prediction_value.py` |
-| Table S12 | `h02_course_policy.py` |
+| Table S12 | `k10_regret_null.py` |
 
 ## Licence
 
